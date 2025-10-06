@@ -6,7 +6,7 @@ This repository hosts a set of fully-structured and styled forms for user **Sign
 
 ### Live Demo
 **The deployed page is live on GitHub Pages!**
-➡️ **[View the Live Site Here]( https://github.com/muskaanmahajan21/login-signup-page.git)** ⬅️
+➡️ **[View the Live Site Here](https://muskaanmahajan21.github.io/login-signup-page/)** ⬅️
 
 ## ✨ Features
 
